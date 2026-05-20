@@ -1,0 +1,227 @@
+{
+    "activeModule": "dashboard",
+    "role": "admin",
+    "language": "fr",
+    "clients": [
+        {
+            "id": 1,
+            "name": "Karim Benali",
+            "phone": "06 21 45 87 10",
+            "email": "karim.benali@email.fr",
+            "address": "18 rue des Lilas, Paris",
+            "notes": "Client régulier, préfère les notifications SMS."
+        },
+        {
+            "id": 2,
+            "name": "Nadia Martin",
+            "phone": "06 44 09 12 32",
+            "email": "nadia.martin@email.fr",
+            "address": "42 avenue Carnot, Lyon",
+            "notes": "Facturation société pour les interventions flotte."
+        }
+    ],
+    "vehicles": [
+        {
+            "id": 1,
+            "clientId": 1,
+            "brand": "Peugeot",
+            "model": "308",
+            "plate": "GH-245-KL",
+            "vin": "VF3LBYHZPJS102455",
+            "mileage": 128450,
+            "fuel": "Diesel",
+            "year": 2018,
+            "condition": "Rayure aile arrière droite, voyant moteur allumé."
+        },
+        {
+            "id": 2,
+            "clientId": 2,
+            "brand": "Renault",
+            "model": "Clio V",
+            "plate": "FM-992-QA",
+            "vin": "VF1RJA00367219044",
+            "mileage": 61200,
+            "fuel": "Essence",
+            "year": 2021,
+            "condition": "Choc pare-chocs avant, optique gauche fissurée."
+        }
+    ],
+    "interventions": [
+        {
+            "id": 1001,
+            "clientId": 1,
+            "vehicleId": 1,
+            "type": "mécanique",
+            "problem": "Perte de puissance et témoin moteur.",
+            "diagnostic": "Débitmètre encrassé, filtre à air saturé.",
+            "status": "réparation en cours",
+            "owner": "Sofiane Haddad",
+            "entryDate": "2026-05-16",
+            "dueDate": "2026-05-24",
+            "parts": [
+                "Filtre à air",
+                "Nettoyant admission"
+            ],
+            "laborHours": 3,
+            "notes": "Prévenir le client avant essai routier.",
+            "progress": 68
+        },
+        {
+            "id": 1002,
+            "clientId": 2,
+            "vehicleId": 2,
+            "type": "carrosserie",
+            "problem": "Pare-chocs avant endommagé.",
+            "diagnostic": "Remplacement pare-chocs et peinture complète.",
+            "status": "devis en attente",
+            "owner": "Lina Costa",
+            "entryDate": "2026-05-17",
+            "dueDate": "2026-05-27",
+            "parts": [
+                "Pare-chocs avant",
+                "Peinture gris métal"
+            ],
+            "laborHours": 7,
+            "notes": "Photos avant ajoutées au dossier.",
+            "progress": 25
+        }
+    ],
+    "stock": [
+        {
+            "id": 1,
+            "ref": "FLT-AIR-308",
+            "name": "Filtre à air Peugeot 308",
+            "brand": "Bosch",
+            "category": "Consommation interne",
+            "buyPrice": 12,
+            "sellPrice": 25,
+            "qty": 4,
+            "min": 5,
+            "supplier": "AutoParts Pro",
+            "location": "A-03"
+        },
+        {
+            "id": 2,
+            "ref": "OIL-5W30",
+            "name": "Huile moteur 5W30 5L",
+            "brand": "TotalEnergies",
+            "category": "Consommation interne",
+            "buyPrice": 27,
+            "sellPrice": 45,
+            "qty": 18,
+            "min": 8,
+            "supplier": "LubriStock",
+            "location": "B-01"
+        },
+        {
+            "id": 3,
+            "ref": "BATT-70AH",
+            "name": "Batterie 70Ah",
+            "brand": "Varta",
+            "category": "Vente client",
+            "buyPrice": 78,
+            "sellPrice": 129,
+            "qty": 6,
+            "min": 3,
+            "supplier": "Battery Center",
+            "location": "M-12"
+        }
+    ],
+    "quotes": [
+        {
+            "id": 501,
+            "clientId": 1,
+            "vehicleId": 1,
+            "interventionId": 1001,
+            "status": "accepté",
+            "validUntil": "2026-06-02",
+            "partsTotal": 57,
+            "laborTotal": 180,
+            "discount": 0,
+            "vat": 47.4,
+            "paid": 120
+        },
+        {
+            "id": 502,
+            "clientId": 2,
+            "vehicleId": 2,
+            "interventionId": 1002,
+            "status": "envoyé au client",
+            "validUntil": "2026-06-05",
+            "partsTotal": 310,
+            "laborTotal": 420,
+            "discount": 30,
+            "vat": 140,
+            "paid": 0
+        }
+    ],
+    "employees": [
+        {
+            "id": 1,
+            "name": "Sofiane Haddad",
+            "role": "Mécanicien",
+            "phone": "06 10 11 12 13",
+            "email": "sofiane@garage.local",
+            "startDate": "2024-03-12",
+            "contract": "CDI",
+            "rate": "22 €/h",
+            "active": true
+        },
+        {
+            "id": 2,
+            "name": "Lina Costa",
+            "role": "Carrossière",
+            "phone": "06 20 21 22 23",
+            "email": "lina@garage.local",
+            "startDate": "2023-09-04",
+            "contract": "CDI",
+            "rate": "24 €/h",
+            "active": true
+        },
+        {
+            "id": 3,
+            "name": "Mehdi Roux",
+            "role": "Magasinier",
+            "phone": "06 30 31 32 33",
+            "email": "mehdi@garage.local",
+            "startDate": "2025-01-08",
+            "contract": "CDD",
+            "rate": "19 €/h",
+            "active": true
+        }
+    ],
+    "attendance": [
+        {
+            "id": 1,
+            "employeeId": 1,
+            "date": "2026-05-18",
+            "in": "08:02",
+            "break": "00:45",
+            "out": "",
+            "status": "présent"
+        },
+        {
+            "id": 2,
+            "employeeId": 2,
+            "date": "2026-05-18",
+            "in": "08:21",
+            "break": "00:35",
+            "out": "",
+            "status": "retard"
+        },
+        {
+            "id": 3,
+            "employeeId": 3,
+            "date": "2026-05-18",
+            "in": "",
+            "break": "",
+            "out": "",
+            "status": "absence"
+        }
+    ],
+    "notifications": [
+        "Stock faible : Filtre à air Peugeot 308",
+        "Devis 502 en attente de réponse client",
+        "Intervention 1001 livraison prévue le 24\/05\/2026"
+    ]
+}
