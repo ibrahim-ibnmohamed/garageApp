@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GaragePilot</title>
+    <title>GaragePilot - Gestion garage automobile</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -13,52 +13,36 @@
           <span class="brand-mark">GP</span>
           <div>
             <strong>GaragePilot</strong>
-            <small>Gestion atelier</small>
+            <small>Garage automobile</small>
           </div>
         </div>
-        <nav id="moduleNav" class="nav-list" aria-label="Modules"></nav>
+        <nav id="moduleNav" class="nav-list" aria-label="Modules de gestion"></nav>
       </aside>
 
       <main class="workspace">
         <header class="topbar">
           <div>
-            <p class="eyebrow" data-i18n="pageEyebrow">Plateforme garage automobile</p>
+            <p class="eyebrow">Logiciel de gestion pour garage automobile</p>
             <h1 id="pageTitle">Tableau de bord</h1>
           </div>
           <div class="topbar-actions">
-            <label class="role-switch">
-              <span data-i18n="profile">Profil</span>
+            <label class="field compact">
+              <span>Profil</span>
               <select id="roleSelect">
                 <option value="admin">Administrateur</option>
-                <option value="employee">Employé</option>
-                <option value="body">Carrossier</option>
+                <option value="mechanic">Employé / mécanicien</option>
+                <option value="bodyworker">Carrossier</option>
                 <option value="stock">Magasinier</option>
                 <option value="client">Client</option>
               </select>
             </label>
-            <label class="role-switch">
-              <span data-i18n="language">Langue</span>
-              <select id="languageSelect">
-                <option value="fr">Français</option>
-                <option value="en">English</option>
-                <option value="ar">???????</option>
-              </select>
-            </label>
-            <button id="resetData" class="ghost-button" type="button" data-i18n="reset">Réinitialiser</button>
+            <button id="resetData" class="ghost-button" type="button">Réinitialiser</button>
           </div>
         </header>
 
         <section id="content" class="content" aria-live="polite"></section>
       </main>
     </div>
-
-    <template id="statTemplate">
-      <article class="stat-card">
-        <span></span>
-        <strong></strong>
-        <small></small>
-      </article>
-    </template>
 
     <script src="app.js"></script>
   </body>
